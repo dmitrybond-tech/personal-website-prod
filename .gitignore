@@ -26,6 +26,11 @@ Thumbs.db
 .env.local
 .env.*
 *.local
+env.prod
+env.build
+*.key
+*.pem
+*.secret
 
 # logs
 npm-debug.log*
