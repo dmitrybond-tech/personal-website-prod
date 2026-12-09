@@ -59,7 +59,7 @@ export function makeCalDataLink(username: string, eventSlug: string): string {
  */
 export function getCalConfig() {
   // For Astro/Vite, use import.meta.env for public env vars
-  const env = typeof import !== 'undefined' && import.meta?.env ? import.meta.env : {};
+  const env = import.meta.env ?? {};
   
   // Fallback to process.env for SSR (build-time)
   const processEnv = typeof process !== 'undefined' ? process.env : {};

@@ -66,7 +66,7 @@ export function buildCalOverlayUrl(base: string, slug: string): string {
  */
 export function calInlineHref(eventSlug: string): string {
   // For Astro/Vite: use import.meta.env for public env vars (build-time)
-  const env = typeof import !== 'undefined' && import.meta?.env ? import.meta.env : {};
+  const env = import.meta.env ?? {};
   
   // Fallback to process.env for SSR (build-time)
   const processEnv = typeof process !== 'undefined' ? process.env : {};
