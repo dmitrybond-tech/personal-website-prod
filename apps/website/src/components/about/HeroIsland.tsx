@@ -111,7 +111,7 @@ export default function HeroIsland({
             )}
             {location && (
               <a 
-                href="https://www.google.com/maps?q=55.03055266227897,82.92296996190106"
+                href="https://maps.app.goo.gl/Y5Eq569UwMbkUNRGA"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm cv-muted mt-1 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--cv-ring)] rounded-sm inline-block"

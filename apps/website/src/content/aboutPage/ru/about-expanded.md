@@ -21,7 +21,7 @@ sections:
           value: dima@dmitrybond.tech
           url: mailto:dima@dmitrybond.tech
         - label: Местоположение
-          value: Сибирь, Россия
+          value: Санкт-Петербург, Россия
         - label: Должность
           value: Технический менеджер проектов
       tags:

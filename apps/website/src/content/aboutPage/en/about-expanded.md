@@ -20,7 +20,7 @@ sections:
           value: dima@dmitrybond.tech
           url: mailto:dima@dmitrybond.tech
         - label: Location
-          value: Siberia, Russia
+          value: Saint-Petersburg, Russia
         - label: Role
           value: Technical Project Manager
       tags:
