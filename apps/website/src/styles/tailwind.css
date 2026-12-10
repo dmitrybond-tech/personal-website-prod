@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+/* Theme is driven by the .dark class on <html> (set via shared/lib/theme.ts),
+   NOT by the OS prefers-color-scheme media query. Without this, all dark:*
+   utilities follow the OS theme and ignore the in-app toggle button. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   /* Colors: map cv-root variables to Tailwind tokens */
   --color-primary-50: var(--cv-primary-50);

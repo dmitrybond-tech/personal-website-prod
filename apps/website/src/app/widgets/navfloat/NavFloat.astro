@@ -50,8 +50,11 @@ const localeSwitchHref = switchLocaleHref(Astro.url.pathname, oppositeLocale);
       aria-label={currentLocale === 'en' ? 'Toggle theme' : 'Переключить тему'}
       onClick="(function(){
         const k='theme'; const root=document.documentElement;
-        const dark=root.classList.toggle('dark'); 
-        localStorage.setItem(k,dark?'dark':'light');
+        const dark=root.classList.toggle('dark');
+        const t=dark?'dark':'light';
+        root.setAttribute('data-theme',t);
+        localStorage.setItem(k,t);
+        window.dispatchEvent(new CustomEvent('themechange',{detail:{theme:t}}));
       })()"
     >
       <svg class="theme-icon-light w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
